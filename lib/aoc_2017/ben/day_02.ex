@@ -28,4 +28,5 @@ defmodule Aoc2017.Ben.Day02 do
   defp do_divisible([_next | rest], snapshot, max, acc), do: do_divisible(rest, snapshot, max, acc)
   defp do_divisible([], snapshot, _max, acc), do: evenly_divisible_values(snapshot, acc)
 
+  # challenge says that there IS exactly ONE match! So, no need to handle a failed case.
 end
