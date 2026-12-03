@@ -1,12 +1,9 @@
 defmodule Ben.Aoc2026.Day02 do
   @moduledoc ~S"""
   Day 02 - Fulminating Farmland
-  """
 
-  @doc ~S"""
-  part1/1 takes a string of numbers(ids) separated by a carrage return and finds the 3 most common "ids" and multiplies these together.
+  Today's challenge asks us to count the steps it takes to follow a program. Then it asks us to reorder the program to maximize the steps the program needs to take.
   """
-
 
   @spec part1(String.t()) :: non_neg_integer
   def part1(program) do
